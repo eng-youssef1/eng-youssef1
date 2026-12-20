@@ -7,6 +7,8 @@
 [![Email](https://img.shields.io/badge/Email-yousefsalahali%40std.mans.edu.eg-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yousefsalahali@std.mans.edu.eg)
 [![GitHub](https://img.shields.io/badge/GitHub-eng--youssef1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eng-youssef1)
 
+**[Live Portfolio — YS // SEC](https://eng-youssef1.github.io/ys-security-portfolio/)**
+
 </div>
 
 ---
@@ -43,13 +45,17 @@ I'm a Computer Science & Engineering student at **Mansoura University** focused 
 
 ## Featured Projects
 
-| Project | Description | Tech / Focus |
-|---|---|---|
-| [**Final-Project**](https://github.com/eng-youssef1/Final-Project) | Multi-site enterprise network featuring VLANs, Inter-VLAN Routing, OSPF, DHCP, Static NAT, VLSM, EtherChannel, SSH & WAN connectivity, with verification report. | Cisco Packet Tracer, CCNA, Networking |
-| [**Portofoilio12**](https://github.com/eng-youssef1/Portofoilio12) | Personal cybersecurity portfolio website (**YS_Security**) showcasing skills, services, and certifications. | HTML, CSS, JavaScript |
-| [**Worker.app**](https://github.com/eng-youssef1/Worker.app) | Web-based worker management utility with documentation. | HTML, CSS, JavaScript |
-| [**linear-system-solver**](https://github.com/eng-youssef1/linear-system-solver) | Interactive browser tool for solving systems of linear equations. | HTML, CSS, JavaScript |
-| [**quran-kareem-progress**](https://github.com/eng-youssef1/quran-kareem-progress) | Lightweight web tracker for monitoring Quran reading and memorization progress. | HTML, CSS, JavaScript |
+| Project | Description | Tech / Focus | Links |
+|---|---|---|---|
+| [**enterprise-network-ccna**](https://github.com/eng-youssef1/enterprise-network-ccna) | Multi-site enterprise network featuring VLANs, Inter-VLAN Routing, OSPF, DHCP, Static NAT, VLSM, EtherChannel, SSH & WAN connectivity, with verification report. | Cisco Packet Tracer, CCNA, Networking | [Repo](https://github.com/eng-youssef1/enterprise-network-ccna) |
+| [**ys-security-portfolio**](https://github.com/eng-youssef1/ys-security-portfolio) | Personal cybersecurity portfolio website (**YS // SEC**, v2) with dark/light theme and EmailJS contact form. | HTML5, CSS3, JavaScript | [Live](https://eng-youssef1.github.io/ys-security-portfolio/) · [Repo](https://github.com/eng-youssef1/ys-security-portfolio) |
+| [**worker-task-manager**](https://github.com/eng-youssef1/worker-task-manager) | Arabic RTL web app for tracking worker payments, balances, and daily tasks with PDF/image export and WhatsApp sharing. | HTML5, CSS3, JavaScript | [Live](https://eng-youssef1.github.io/worker-task-manager/) · [Repo](https://github.com/eng-youssef1/worker-task-manager) |
+| [**exam-track**](https://github.com/eng-youssef1/exam-track) | **EXAM//TRACK** — Arabic RTL university exam countdown tracker with offline persistence. | React 18, Tailwind CSS, localStorage | [Live](https://eng-youssef1.github.io/exam-track/) · [Repo](https://github.com/eng-youssef1/exam-track) |
+| [**quran-kareem-progress**](https://github.com/eng-youssef1/quran-kareem-progress) | **Hifdh Pro** — Interactive Quran memorization tracker across 114 surahs with streak tracking, analytics, and timeline. | HTML5, CSS3, JavaScript | [Live](https://eng-youssef1.github.io/quran-kareem-progress/) · [Repo](https://github.com/eng-youssef1/quran-kareem-progress) |
+| [**linear-system-solver**](https://github.com/eng-youssef1/linear-system-solver) | Zero-dependency browser tool solving linear systems via Gaussian (REF) and Gauss-Jordan (RREF) elimination. | HTML5, CSS3, JavaScript | [Live](https://eng-youssef1.github.io/linear-system-solver/) · [Repo](https://github.com/eng-youssef1/linear-system-solver) |
+| [**one-gym-landing-page**](https://github.com/eng-youssef1/one-gym-landing-page) | **One Gym** — Responsive gym landing page with animated typing hero, services, plans, and reviews. | HTML5, CSS3, JavaScript, Typed.js | [Live](https://eng-youssef1.github.io/one-gym-landing-page/) · [Repo](https://github.com/eng-youssef1/one-gym-landing-page) |
+
+<sub>Also available: [ysalahx-portfolio-v1](https://github.com/eng-youssef1/ysalahx-portfolio-v1) ([Live](https://eng-youssef1.github.io/ysalahx-portfolio-v1/)) — first iteration of the cybersecurity & IT support portfolio.</sub>
 
 ---
 
